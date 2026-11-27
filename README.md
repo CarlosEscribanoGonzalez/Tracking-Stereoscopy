@@ -33,7 +33,7 @@ Marker-based tracking and stereoscopic rendering project written in C++ with Ope
 * Capacity of the VAO/VBO arrays extended to support more objects
 * The model matrix of the new cube is built every frame from the second marker's pose, reflecting the X and Z axes so the rotation matches what the camera sees
 
-### Part 2: Stereoscopy
+### Stereoscopy
 **Toe-in**
 * Both cameras are offset by `eyeSeparation` and look at a fixed point, the origin
 * The view matrix is recomputed for each eye before rendering
