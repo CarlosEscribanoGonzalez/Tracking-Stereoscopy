@@ -55,4 +55,4 @@ Marker-based tracking and stereoscopic rendering project written in C++ with Ope
 * ArUco
 
 ## Disclaimer
-Due to the tedious setup the project requires, I am only publishing the source code I developed myself. The remaining base code is not mine and is not included, so this repository is not compilable on its own.
+Due to the tedious setup the project requires, I am only publishing the source code I developed/edited myself. The remaining base code is not mine and is not included, so this repository is not compilable on its own.
