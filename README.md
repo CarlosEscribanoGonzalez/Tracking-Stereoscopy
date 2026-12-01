@@ -1,6 +1,6 @@
 ## Project Information
 * **Creation date**: November 30, 2025
-* **Context:** Master's Degree Project
+* **Context**: Master's Degree Project
 
 ## Overview
 Marker-based tracking and stereoscopic rendering project written in C++ with OpenGL, OpenCV and [ArUco](https://www.uco.es/investiga/grupos/ava/portfolio/aruco/). The first part uses ArUco markers detected through a webcam to control a virtual camera and a virtual object in real time. The second part renders the scene in stereo using two different methods, **toe-in** and **off-axis**, with red/blue anaglyph filters.
